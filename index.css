@@ -1,0 +1,60 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-black: #000000;
+  --bg-zinc-950: #09090b;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-black);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Selection */
+::selection {
+  background: white;
+  color: black;
+}
+
+/* Layout Utilities */
+.view-container {
+  @apply w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.responsive-title {
+  @apply text-4xl sm:text-5xl md:text-6xl font-extralight tracking-tight leading-tight;
+}
+
+.responsive-subtitle {
+  @apply text-base sm:text-lg text-zinc-500 font-light leading-relaxed max-w-md;
+}
+
+.glass-card {
+  @apply bg-zinc-900/50 backdrop-blur-xl border border-zinc-800 rounded-2xl sm:rounded-3xl;
+}
